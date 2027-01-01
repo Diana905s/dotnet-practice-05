@@ -1,0 +1,13 @@
+  Determining projects to restore...
+  Restored C:\Users\winechester\Desktop\pr8_shop\pr8_shop\Shop.BLL\Shop.BLL.csproj (in 6,42 sec).
+  Restored C:\Users\winechester\Desktop\pr8_shop\pr8_shop\Shop.DAL\Shop.DAL.csproj (in 6,42 sec).
+  Restored C:\Users\winechester\Desktop\pr8_shop\pr8_shop\Shop.Api\Shop.Api.csproj (in 6,42 sec).
+  Shop.DAL -> C:\Users\winechester\Desktop\pr8_shop\pr8_shop\Shop.DAL\bin\Debug\net10.0\Shop.DAL.dll
+  Shop.BLL -> C:\Users\winechester\Desktop\pr8_shop\pr8_shop\Shop.BLL\bin\Debug\net10.0\Shop.BLL.dll
+  Shop.Api -> C:\Users\winechester\Desktop\pr8_shop\pr8_shop\Shop.Api\bin\Debug\net10.0\Shop.Api.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:16.61
